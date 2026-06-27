@@ -1,0 +1,30 @@
+año,mes,bev,acum_año,total_mercado_mes,nota,fuente
+2024,1,30,30,30000,,ACARA estimado
+2024,2,35,65,28000,,ACARA estimado
+2024,3,40,105,32000,,ACARA estimado
+2024,4,42,147,35000,,ACARA estimado
+2024,5,45,192,34000,,ACARA estimado
+2024,6,48,240,36000,,ACARA estimado
+2024,7,52,292,38000,,ACARA estimado
+2024,8,55,347,39000,,ACARA estimado
+2024,9,69,416,40000,,ACARA/insideevs
+2024,10,51,467,41000,,ACARA estimado
+2024,11,38,505,42000,,ACARA estimado
+2024,12,52,557,55000,,ACARA-total anual 557
+2025,1,45,45,42000,,ACARA estimado
+2025,2,48,93,38000,,ACARA estimado
+2025,3,57,150,44000,pre-decreto 49/2025,ACARA estimado
+2025,4,62,212,48000,decreto 49 en vigor,ACARA estimado
+2025,5,91,303,50000,,ACARA estimado
+2025,6,85,388,52000,,ACARA estimado
+2025,7,72,460,49000,,ACARA estimado
+2025,8,52,512,51000,,ACARA/insideevs
+2025,9,159,671,55000,primer mes datos mensuales oficiales,ACARA-SIOMAA insideevs
+2025,10,90,761,55000,,ACARA estimado
+2025,11,225,986,54000,+492% vs nov 2024,ACARA-SIOMAA Ambito
+2025,12,293,1279,65000,cierre cupo 31/ene,ACARA total anual 1279
+2026,1,533,533,55000,cupo 2025 vencía 31/ene,Autoblog/Infobae
+2026,2,555,1088,52000,BYD Dolphin Mini 61% del mes,Infobae
+2026,3,529,1617,-4.5% vs feb,Autoblog
+2026,4,747,2364,+35% vs mar,Cronista/Autoblog
+2026,5,647,3011,-10.6% vs abr,Autoblog

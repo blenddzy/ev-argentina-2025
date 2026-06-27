@@ -1,0 +1,6 @@
+provincia,cargadores_publicos,tipo_predominante,operadores,fuente
+Buenos Aires (CABA+provincia),150,AC_lento,YPF/Shell/Axion/Chargebox,pv-magazine/eldiario24
+Córdoba,25,AC_lento,YPF/privados,eldiario24
+Mendoza,14,AC_lento,YPF/privados,eldiario24
+Rosario (Santa Fe),12,AC_lento,privados,eldiario24
+Resto del país,59,AC_lento,dispersos,estimado

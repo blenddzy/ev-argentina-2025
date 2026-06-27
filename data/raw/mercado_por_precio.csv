@@ -1,0 +1,38 @@
+modelo,unidades_2025,precio_usd_desde,precio_usd_hasta,tecnologia,segmento,origen,produccion_local
+Renault Kwid,18500,10500,12000,nafta,hatchback_b,India/Brasil,no
+Fiat Mobi,12000,10000,11500,nafta,hatchback_b,Brasil,no
+Toyota Yaris,30150,13700,16500,nafta,hatchback_b,Brasil,no
+Fiat Cronos,29905,14000,18000,nafta,sedan_b,Brasil,no
+Peugeot 208,29092,15500,20000,nafta,hatchback_b,Argentina,si
+Volkswagen Polo,21324,17000,22000,nafta,hatchback_b,Argentina,si
+Chevrolet Onix,15000,14000,18000,nafta,hatchback_b,Brasil,no
+Renault Sandero,10000,13000,16000,nafta,hatchback_b,Brasil,no
+Fiat Pulse,11000,16000,20000,nafta,suv_b,Brasil,no
+Volkswagen Tera,9000,17000,22000,nafta,suv_b,Brasil,no
+Renault Kardian,12000,18500,23000,nafta,suv_b,Brasil,no
+Peugeot 2008,13000,20000,26000,nafta,suv_b,Argentina,si
+Chevrolet Tracker,17647,19500,25500,nafta,suv_b,Argentina,si
+Volkswagen Taos,16523,23000,30000,nafta,suv_c,Argentina,si
+Ford Territory,14000,25500,33000,nafta,suv_c,China,no
+Toyota Corolla,9000,22000,30000,nafta,sedan_c,Brasil,no
+Toyota Hilux,30768,35000,58000,nafta,pickup,Argentina,si
+Ford Ranger,24976,35000,55000,nafta,pickup,Argentina,si
+Volkswagen Amarok,23612,40000,70000,nafta,pickup,Argentina,si
+Toyota SW4,8000,50000,70000,nafta,suv_d,Argentina,si
+Haval Jolion,9500,28990,30990,hev,suv_b,China,no
+BAIC BJ30,11000,35800,45700,hev,suv_c,China,no
+Toyota Corolla Cross HEV,9142,35000,42000,hev,suv_c,Brasil,no
+Toyota Corolla HEV,3651,28000,35000,hev,sedan_c,Brasil,no
+Haval H6,5000,33500,35500,hev,suv_c,China,no
+Ford Territory HEV,4000,32000,38000,hev,suv_c,China,no
+Renault Arkana MHEV,2246,28000,35000,mhev,suv_c,Brasil,no
+Mercedes-Benz GLC 300,274,85000,120000,mhev,suv_d,Alemania,no
+Audi Q5,261,90000,130000,mhev,suv_d,Mexico,no
+BYD Song Pro PHEV,300,38000,45000,phev,suv_c,China,no
+BYD Dolphin Mini BEV,175,22990,22990,bev,hatchback_b,China,no
+BYD Yuan Pro BEV,169,29990,29990,bev,suv_b,China,no
+Chevrolet Spark EUV BEV,206,30437,30437,bev,suv_b,Korea,no
+Volvo EX30 BEV,140,47000,55000,bev,suv_b,China/Suecia,no
+Renault Megane E-Tech BEV,104,42424,42424,bev,hatchback_c,Francia,no
+Renault Kwid E-Tech BEV,126,18000,18000,bev,hatchback_b,India,no
+Coradir Tito BEV,77,12000,12000,bev,microcar,Argentina,si

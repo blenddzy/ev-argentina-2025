@@ -1,0 +1,8 @@
+modelo,marca,unidades_2025,precio_usd,autonomia_km,origen,segmento,fuente
+Chevrolet Spark EUV,Chevrolet,206,30437,300,Korea,SUV_compacto,ACARA/Chequeado
+BYD Dolphin Mini,BYD,175,22990,300,China,hatchback,ACARA
+BYD Yuan Pro,BYD,169,29990,400,China,SUV_compacto,ACARA
+Volvo EX30,Volvo,140,47000,440,China/Suecia,SUV_compacto,ACARA
+Renault Megane E-Tech,Renault,104,42424,470,Francia,hatchback,ACARA
+Renault Kwid E-Tech,Renault,126,18000,220,India,hatchback,ACARA
+Coradir Tito,Coradir,77,15000,180,Argentina,microcar,ACARA
